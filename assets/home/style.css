@@ -1,0 +1,402 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #2b4515;
+  color: #333333;
+}
+
+/* Color Palette Constants:
+   Dark Green: #2b4515
+   Dark Red/Maroon: #710909
+   Light Yellow/Cream: #fff9e6
+   Accent Yellow: #f6e5ad
+*/
+
+/* --- Navigation Bar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 3rem; /* Slightly reduced top/bottom padding to balance the taller logo */
+  background-color: #2b4515;
+}
+
+.logo img {
+  height: 85px;         /* Increased from 50px to make the logo noticeably bigger */
+  width: auto;
+  display: block;
+}
+.nav-links a {
+  font-family: 'Playfair Display', serif;
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 2.2rem;
+  font-weight: 500;
+  font-size: 1.15rem;
+  letter-spacing: 0.8px;
+  text-transform: capitalize; /* Optional: changes "menu" to "Menu" for a cleaner look */
+  transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+/* --- Hero Section --- */
+/* --- Hero Section --- */
+.hero-section {
+  background-color: #2b4515;
+  text-align: center;
+  padding-bottom: 3rem;
+}
+
+.hero-banner {
+  position: relative;
+  width: 94%;            /* Increased width from 90% to fill more horizontal space */
+  max-width: 1400px;     /* Increased max-width so it stretches wider on large screens */
+  margin: 0 auto;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.hero-bg-img {
+  width: 100%;
+  height: 550px;         /* Increased height from 380px to make it longer */
+  object-fit: cover;
+  display: block;
+}
+
+/* Red Arch at the bottom of hero (scaled up slightly to match larger banner) */
+.arch-badge {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #710909;
+  width: 440px;
+  height: 110px;
+  border-top-left-radius: 220px 200px;
+  border-top-right-radius: 220px 200px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 18px;
+}
+
+.arch-badge span {
+  font-family: 'Lora', serif;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+/* --- Welcome Text --- */
+.welcome-text {
+  background-color: #ffffff;
+  width: 100%;
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.welcome-text p {
+  font-family: 'Lora', serif;
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto 2rem auto; /* Forces horizontal centering even without flexbox */
+  color: #710909;
+  font-size: 1.18rem;
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: 0.2px;
+  text-align: center;
+}
+
+.welcome-text strong {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #f6e5ad;
+  color: #000000;
+  text-decoration: none;
+  padding: 0.7rem 2.2rem;
+  border-radius: 30px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border: 1px solid #000000;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.04);
+  background-color: #efe09a;
+}
+
+/* --- Featured Product Section --- */
+.featured-product {
+  display: flex;
+  min-height: 350px;
+}
+
+.product-left-pattern {
+  flex: 1;
+  background-color: #f6e5ad;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 2rem;
+}
+
+/* Polka Dot Background Pattern */
+.dots-grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: radial-gradient(#d67151 20%, transparent 20%);
+  background-size: 18px 18px;
+  opacity: 0.8;
+}
+
+.basket-wrapper {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.basket-img {
+  width: 90%;          /* Besarkan lebar gambar mengikut ruang kotak kiri */
+  max-width: 540px;    /* Had maksimum supaya tidak terlalu besar di skrin lebar */
+  max-height: 420px;   /* Dinaikkan daripada 280px kepada 420px */
+  object-fit: contain;
+}
+.product-right-details {
+  flex: 1.2;
+  background-color: #710909;
+  color: #ffffff;
+  padding: 3rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.badge-best-price {
+  position: absolute;
+  top: -10px;
+  right: 20px;
+  background-color: #e60000;
+  color: #ffffff;
+  padding: 0.8rem;
+  font-weight: 900;
+  font-size: 0.85rem;
+  text-align: center;
+  line-height: 1.1;
+  clip-path: polygon(
+    0% 15%, 15% 15%, 15% 0%, 85% 0%, 85% 15%, 100% 15%, 
+    100% 85%, 85% 85%, 85% 100%, 15% 100%, 15% 85%, 0% 85%
+  );
+  transform: rotate(5deg);
+}
+
+.product-title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin-bottom: 1.2rem;
+  border-left: 4px solid #ffffff;
+  padding-left: 0.8rem;
+}
+
+.product-description {
+  font-size: 1.05rem;
+  line-height: 1.5;
+  max-width: 420px;
+  margin-bottom: 2rem;
+  color: #f0f0f0;
+}
+
+.product-price {
+  font-size: 2rem;
+  font-weight: 900;
+  align-self: flex-end;
+  margin-top: auto;
+}
+
+/* --- Features Section --- */
+.features-section {
+  background-color: #2b4515;
+  color: #ffffff;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  position: relative;
+}
+
+/* Wavy SVG divider on top edge */
+.features-section::before {
+  content: "";
+  position: absolute;
+  top: -25px;
+  left: 0;
+  width: 100%;
+  height: 30px;
+  background: radial-gradient(circle at 10px -5px, transparent 12px, #2b4515 13px);
+  background-size: 24px 40px;
+}
+
+.features-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 2.5rem;
+}
+
+.features-grid {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.feature-icon {
+  font-size: 2.2rem;
+  margin-bottom: 0.8rem;
+  color: #ffffff;
+}
+
+.feature-item h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* --- Customer Feedback Section --- */
+.feedback-section {
+  background-color: #710909;
+  text-align: center;
+  padding: 3.5rem 2rem 4.5rem 2rem;
+  position: relative;
+}
+
+.feedback-section::before {
+  content: "";
+  position: absolute;
+  top: -25px;
+  left: 0;
+  width: 100%;
+  height: 30px;
+  background: radial-gradient(circle at 10px -5px, transparent 12px, #710909 13px);
+  background-size: 24px 40px;
+}
+
+.feedback-title {
+  color: #ffffff;
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 2.5rem;
+}
+
+.feedback-grid {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;               /* Jarak kemas antara setiap kad */
+  max-width: 1050px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.feedback-card {
+  background-color: #ffffff;
+  width: 290px;            /* Lebar kad yang selesa untuk paparan chat */
+  height: 360px;           /* Tinggi kad supaya teks chat tidak terpotong pendek */
+  border-radius: 18px;
+  overflow: hidden;        /* Potong bahagian gambar yang terlebih keluar dari bucu bulat */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  border: 3px solid #ffffff;
+  transition: transform 0.25s ease;
+}
+
+.feedback-card:hover {
+  transform: translateY(-6px);
+}
+
+.feedback-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* Penuhkan kad tanpa gambar penyek */
+  object-position: center;  /* Fokus pada bahagian tengah mesej chat */
+  display: block;
+}
+
+/* --- Call To Action Footer Banner --- */
+.cta-banner {
+  background-color: #ffffff;
+  background-image: 
+    linear-gradient(#e5e5e5 1px, transparent 1px),
+    linear-gradient(90deg, #e5e5e5 1px, transparent 1px);
+  background-size: 20px 20px;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.cta-title {
+  color: #710909;
+  font-size: 4.5rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem;
+  }
+  
+  .featured-product {
+    flex-direction: column;
+  }
+
+  .features-grid {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .feedback-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cta-title {
+    font-size: 2.8rem;
+  }
+}

@@ -1,0 +1,434 @@
+/* Tetapan Asas & Latar Belakang Grid Petak */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #ffffff;
+    background-image: 
+        linear-gradient(to right, #ececec 1px, transparent 1px),
+        linear-gradient(to bottom, #ececec 1px, transparent 1px);
+    background-size: 25px 25px;
+}
+
+/* Navigasi Atas */
+/* Navigasi Atas (Ditebalkan saiznya seperti rujukan) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 45px; /* Ubah padding menegak kepada 22px supaya bar jadi lebih tebal */
+    background-color: #2e4d13; /* Hijau gelap tema */
+}
+
+.nav-logo img {
+    width: 55px;  /* Besarkan sedikit saiz logo topi chef */
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/* Teks navigasi biasa tanpa garisan bulat */
+.navbar nav ul li a {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: lowercase;
+    padding: 8px 26px;
+    border-radius: 30px;
+    border: 1.5px solid transparent; /* Hilangkan garisan bulat putih di luar */
+    transition: 0.3s;
+}
+
+/* Hanya pautan yang aktif (menu) sahaja ada kapsul bulat putih */
+.navbar nav ul li a.active {
+    background-color: #ffffff;
+    color: #344918;
+    border-color: #ffffff;
+}
+/* Bahagian Menu Utama */
+.menu-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Tajuk Utama MENU */
+/* Tajuk Utama MENU */
+/* Tajuk Utama MENU (Ditebalkan garisan huruf) */
+.main-title {
+    font-family: 'Anton', sans-serif;
+    font-size: 70px;                   /* Besarkan sedikit saiz */
+    font-weight: 600;
+    color: #b32d2d;                   /* Warna merah asas */
+    letter-spacing: 9px;
+    margin-bottom: 50px;
+    
+    /* Menambah ketebalan pada garisan tepi huruf */
+    -webkit-text-stroke: 1.5px #b32d2d; 
+}
+
+/* Susunan Grid Kad Menu (4 Kolom) */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+/* Rekaan Kotak Kad Makanan */
+.menu-card {
+    background: #ffffff;
+    border: 2px solid #222222;
+    border-radius: 4px;
+    padding: 12px;
+    position: relative;
+    box-shadow: 2px 2px 0px #222222;
+    text-align: left;
+}
+/* Asas tetapan saiz untuk semua gambar */
+.menu-card img {
+    width: 145px;
+    height: 145px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+    transition: transform 0.3s ease;
+}
+
+/* 1. Spaghetti Carbonara */
+.menu-card:nth-child(1) img { transform: rotate(15deg); }
+
+/* 2. Spaghetti Bolognese */
+.menu-card:nth-child(2) img { transform: rotate(14deg); }
+
+/* 3. Spaghetti Tomyam */
+.menu-card:nth-child(3) img { transform: rotate(12deg); }
+
+/* 4. Chicken Chop */
+.menu-card:nth-child(4) img { transform: rotate(15deg); }
+
+/* 5. Burger Crispy */
+.menu-card:nth-child(5) img { transform: rotate(15deg); }
+
+/* 6. Nasi Ayam Berlado */
+.menu-card:nth-child(6) img { transform: rotate(15deg); }
+
+/* 7. Nasi Ayam Buttermilk */
+.menu-card:nth-child(7) img { transform: rotate(15deg); }
+/* Bahagian Atas Kad (Kategori & Ikon Hati) */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1.5px solid #222222;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+}
+
+/* Label Kategori di Atas Kad (PASTA, GRILLED, dll) */
+/* Label Kategori di Atas Kad (PASTA, GRILLED, dll) */
+.category-tag {
+    font-size: 16px; /* Dibesarkan lagi kepada 16px */
+    font-weight: bold;
+    color: #222222;
+    letter-spacing: 1px;
+}
+
+.heart-icon {
+    font-size: 20px; /* Besarkan ikon tanda suka */
+    color: #222222;
+    cursor: pointer;
+}
+
+/* Tajuk Nama Makanan dalam Kad */
+.menu-details h3 {
+    font-size: 20px; /* Dibesarkan kepada 15px supaya lebih jelas */
+    color: #111111;
+    font-weight: bold;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+/* Harga Makanan (RM4) */
+.menu-details .price {
+    font-size: 20px; /* Dibesarkan kepada 16px */
+    font-weight: bold;
+    color: #111111;
+}
+/* Kotak Gambar Makanan (Diselaraskan saiznya) */
+.image-box {
+    width: 100%;
+    height: 160px; /* Tetapkan ketinggian seragam untuk semua kad */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+/* Memastikan gambar berada dalam kedudukan tegak, kemas dan selari */
+.image-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Mengelakkan gambar daripada terkeluar atau terpesong */
+}
+
+/* Butiran Teks Makanan */
+.menu-details h3 {
+    font-size: 15px;
+    color: #111111;
+    font-weight: bold;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+
+.menu-details .price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #111111;
+}
+
+/* Pita Bestseller Merah Condong */
+.badge-bestseller {
+    position: absolute;
+    bottom: -10px;
+    right: -8px;
+    background-color: #d32f2f;
+    color: white;
+    font-size: 9px;
+    font-weight: bold;
+    padding: 4px 8px;
+    transform: rotate(-6deg);
+    border: 1.5px solid #222;
+    box-shadow: 2px 2px 0px rgba(0,0,0,0.8);
+}
+
+/* Footer Jalur Kuning Penjenamaan */
+.ticker-footer {
+    background-color: #ffe65d; /* Kuning terang */
+    border-top: 2px solid #222;
+    border-bottom: 2px solid #222;
+    padding: 10px 0;
+    overflow: hidden;
+    white-space: nowrap;
+    margin-top: 60px;
+}
+
+.ticker-track {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: bold;
+    color: #222;
+    letter-spacing: 1px;
+}
+
+/* Container Utama Reben */
+/* Container Utama Reben (Besarkan sedikit ketinggian untuk ruang) */
+/* Container Utama Reben (Besarkan ketinggian kepada 180px) */
+/* Container Utama Reben (Besarkan ketinggian kepada 200px) */
+/* Container Utama Reben */
+.ribbon-container {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    margin-top: 40px;
+    overflow: hidden; 
+}
+
+/* Tetapan Asas Reben */
+.ribbon {
+    position: absolute;
+    width: 120%;       
+    left: -10%;      
+    background-color: #ffe65d; 
+    border-top: 2px solid #222222;
+    border-bottom: 2px solid #222222;
+    padding: 7px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Reben Pertama (Atas) */
+.ribbon-1 {
+    top: 45px;          
+    transform: rotate(3deg); 
+    z-index: 2;
+}
+
+/* Reben Kedua (Bawah) */
+.ribbon-2 {
+    top: 110px;         
+    transform: rotate(-3deg); 
+    z-index: 1;
+}
+
+/* Landasan Teks Berulang */
+.ribbon-track {
+    display: inline-flex;
+    width: max-content;
+    font-size: 15px;
+    font-weight: 900;
+    color: #222222;
+    letter-spacing: 1px;
+}
+
+/* Warna Bintang Merah */
+.ribbon-track .star {
+    color: #b32d2d;
+    margin: 0 6px;
+    font-size: 16px;
+}
+
+/* Animasi Bergerak ke Kiri */
+.move-left {
+    animation: scrollLeft 18s linear infinite;
+}
+
+/* Animasi Bergerak ke Kanan */
+.move-right {
+    animation: scrollRight 18s linear infinite;
+}
+
+/* Tetapan Keyframes Pergerakan */
+@keyframes scrollLeft {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes scrollRight {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+/* =========================================
+   TETAPAN KHAS UNTUK PAPARAN TELEFON (MOBILE)
+   ========================================= */
+@media screen and (max-width: 768px) {
+
+    /* 1. Navigasi Atas (Susun menegak & kecilkan ruang) */
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .navbar nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px; /* Jarak antara menu, about us, dan contact us */
+    align-items: center;
+}
+
+.navbar nav ul li a {
+    font-family: 'Space Mono', monospace; /* Menggunakan font monospace tebal khas */
+    font-weight: 700;                     /* Ditebalkan sepenuhnya */
+    font-size: 15px;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: lowercase;            /* Huruf kecil */
+    padding: 8px 26px;
+    border-radius: 30px;
+    border: 1.5px solid transparent; 
+    transition: 0.3s;
+}
+
+/* Bingkai bujur putih hanya muncul pada butang aktif ('menu') atau bila disentuh kursor */
+.navbar nav ul li a.active,
+.navbar nav ul li a:hover {
+    border: 1.5px solid #ffffff;
+    background-color: transparent;
+    color: #ffffff;
+}
+
+    /* 2. Tajuk Utama MENU */
+    .main-title {
+        font-size: 48px;
+        margin-bottom: 30px;
+        letter-spacing: 2px;
+    }
+
+    /* 3. Susunan Kad Menu (Tukar daripada 4 kolum kepada 1 atau 2 kolum) */
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 kad sebaris untuk telefon */
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    .menu-card {
+        padding: 12px;
+    }
+
+    /* Kecilkan sedikit kotak gambar di telefon */
+    .image-box {
+        height: 110px;
+        margin-bottom: 10px;
+    }
+
+    .category-tag {
+        font-size: 12px;
+    }
+
+    .menu-details h3 {
+        font-size: 13px;
+    }
+
+    .menu-details .price {
+        font-size: 14px;
+    }
+
+    /* 4. Reben Kuning Bergerak */
+    .ribbon-container {
+        height: 140px;
+        margin-top: 30px;
+    }
+
+    .ribbon-1 {
+        top: 25px;
+    }
+
+    .ribbon-2 {
+        top: 75px;
+    }
+
+    .ribbon-track {
+        font-size: 12px;
+    }
+}
+
+/* Jika skrin telefon sangat kecil (contoh: iPhone SE / skrin bawah 480px) */
+@media screen and (max-width: 480px) {
+    .menu-grid {
+        grid-template-columns: 1fr; /* 1 kad penuh sebaris supaya lebih jelas */
+        padding: 0 25px;
+    }
+
+    .image-box {
+        height: 150px;
+    }
+}

@@ -1,0 +1,368 @@
+/* Tetapan Asas & Latar Belakang Grid */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    background-image: 
+        linear-gradient(to right, #eeeeee 1px, transparent 1px),
+        linear-gradient(to bottom, #eeeeee 1px, transparent 1px);
+    background-size: 28px 28px;
+    color: #222222;
+    overflow-x: hidden;
+}
+
+
+/* Navigasi Atas */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 45px;
+    background-color: #2e4d13;
+}
+
+.nav-logo img {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.navbar nav ul li a {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: lowercase;
+    padding: 8px 26px;
+    border-radius: 30px;
+    border: 1.5px solid transparent;
+    transition: 0.3s;
+}
+
+/* Butang aktif (about us) berwarna putih dengan teks hijau gelap */
+.navbar nav ul li a.active {
+    background-color: #ffffff;
+    color: #344918; /* Warna hijau gelap agar teks jelas dibaca */
+    border-color: #ffffff;
+}
+
+/* Seksyen Tajuk ABOUT US & Lokasi */
+/* Seksyen Tajuk ABOUT US & Lokasi */
+.about-hero {
+    max-width: 1200px;
+    margin: 40px auto 60px;
+    padding: 0 40px;
+}
+
+/* Tajuk Utama ABOUT US (Lebih nipis dan elegan) */
+.page-title {
+    font-family: 'Poppins', sans-serif; /* Tukar kepada Poppins supaya boleh dilaras ketebalannya */
+    font-size: 65px;                   /* Saiz */
+    font-weight: 700;                  /* Ketebalan sederhana (boleh tukar ke 600 jika nak lebih nipis) */
+    color: #b32d2d;                    /* Warna merah */
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+    -webkit-text-stroke: 0px transparent; /* Pastikan tiada kesan tebal manual */
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Nota Kertas Berbiku */
+.note-wrapper {
+    position: relative;
+    flex: 1;
+    max-width: 500px;
+    padding-top: 25px;
+}
+
+.paperclip {
+    position: absolute;
+    top: -10px;
+    left: 25px;
+    width: 45px;
+    height: 90px;
+    z-index: 5;
+    filter: drop-shadow(2px 4px 3px rgba(0,0,0,0.15));
+}
+
+.scalloped-note {
+    background-color: #f4f2ef;
+    padding: 45px 35px 35px;
+    border-radius: 16px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+    background-image: 
+        radial-gradient(circle at 15px 0, #f4f2ef 14px, transparent 15px),
+        radial-gradient(circle at 15px 100%, #f4f2ef 14px, transparent 15px);
+    background-size: 30px 100%;
+    position: relative;
+}
+
+/* Jarakkan tajuk nota ke bawah sedikit */
+.scalloped-note h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 15px;  /* Tambah jarak dari bahagian atas nota */
+    margin-bottom: 12px;
+    color: #111111;
+}
+
+.scalloped-note p {
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: #222222;
+    margin-bottom: 12px;
+}
+
+/* Bahagian Peta Lokasi */
+.location-box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.location-title {
+    font-family: 'Anton', sans-serif;
+    font-size: 38px;
+    color: #b32d2d;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.map-img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Mengecilkan saiz keseluruhan bahagian berbelah dua */
+.split-section {
+    display: flex;
+    width: 100%;
+    min-height: 320px; /* Dikecilkan dari 430px ke 320px (kurang tinggi) */
+    margin-bottom: 50px;
+}
+
+/* Mengecilkan ruang dalam dan lebar kotak teks maroon/hijau */
+.split-text {
+    flex: 0.85; /* Mengurangkan kelebaran kotak teks berbanding gambar (sebelum ini 1) */
+    padding: 35px 45px; /* Dikecilkan dari 55px 65px supaya kotak lebih padat */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #ffffff;
+}
+
+/* Bahagian gambar mengambil baki ruang supaya seimbang */
+.split-image {
+    flex: 1.15;
+    overflow: hidden;
+}
+.split-text h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.split-text p {
+    font-size: 15.5px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.split-text ul {
+    padding-left: 22px;
+}
+
+.split-text ul li {
+    font-size: 15.5px;
+    line-height: 1.65;
+    margin-bottom: 10px;
+}
+
+/* Warna Khusus Seksyen 1 (Maroon) & Seksyen 2 (Hijau Zaitun) */
+.maroon-section .split-text {
+    background-color: #630808;
+}
+
+.olive-section .split-text {
+    background-color: #5d684a;
+}
+
+/* Penjajaran Kanan untuk Why Choose Us? */
+.split-text.right-align {
+    text-align: right;
+}
+
+.split-text.right-align ul {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+/* Mengehadkan ketinggian gambar supaya tidak terlalu besar/panjang */
+.split-image {
+    flex: 1;
+    height: 380px; /* Hadkan ketinggian kotak gambar (boleh ubah ke 320px atau 350px jika mahu lebih kecil) */
+    overflow: hidden;
+}
+
+.split-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Memastikan gambar memenuhi ruang dengan cantik tanpa merenggangkan nisbah asal */
+    display: block;
+}
+
+/* Grafik Bekas Take Out NOW !!! (Dikecilkan saiznya) */
+.takeout-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 20px;
+}
+
+.takeout-img {
+    width: 100%;
+    max-width: 230px; /* Dikecilkan lagi kepada 180px (atau boleh ubah ke 150px jika mahu lebih kecil) */
+    height: auto;
+    filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.08));
+}
+/* Reben Kuning Bergerak */
+.ribbon-container {
+    position: relative;
+    width: 100%;
+    height: 185px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.ribbon {
+    position: absolute;
+    width: 120%;
+    left: -10%;
+    background-color: #ffe65d;
+    border-top: 2px solid #222222;
+    border-bottom: 2px solid #222222;
+    padding: 7px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.ribbon-1 {
+    top: 40px;
+    transform: rotate(2.5deg);
+    z-index: 2;
+}
+
+.ribbon-2 {
+    top: 105px;
+    transform: rotate(-2.5deg);
+    z-index: 1;
+}
+
+.ribbon-track {
+    display: inline-flex;
+    width: max-content;
+    font-family: monospace, sans-serif;
+    font-size: 15px;
+    font-weight: 900;
+    color: #222222;
+    letter-spacing: 1px;
+}
+
+.ribbon-track .star {
+    color: #b32d2d;
+    margin: 0 6px;
+}
+
+.move-left {
+    animation: scrollLeft 28s linear infinite;
+}
+
+.move-right {
+    animation: scrollRight 28s linear infinite;
+}
+
+@keyframes scrollLeft {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+}
+
+@keyframes scrollRight {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0%); }
+}
+
+/* =========================================
+   RESPONSIF UNTUK PAPARAN TELEFON (MOBILE)
+   ========================================= */
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .navbar nav ul {
+        gap: 12px;
+    }
+
+    .page-title {
+        font-size: 52px;
+        text-align: center;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .split-section {
+        flex-direction: column;
+    }
+
+    /* Susun gambar dahulu sebelum teks di telefon untuk seksyen kedua */
+    .olive-section {
+        flex-direction: column;
+    }
+
+    .split-text {
+        padding: 35px 25px;
+    }
+
+    .split-text.right-align {
+        text-align: left;
+    }
+
+    .split-image img {
+        height: 280px;
+    }
+
+    .takeout-img {
+        max-width: 290px;
+    }
+}
+

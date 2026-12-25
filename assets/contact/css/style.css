@@ -1,0 +1,385 @@
+
+/* =====================================
+   GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #000;
+}
+
+
+/* =====================================
+   NAVIGATION BAR
+===================================== */
+
+.navbar {
+    width: 100%;
+    height: 86px;
+    background-color: #214900;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 25px 0 35px;
+}
+
+.logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.navbar nav ul {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    list-style: none;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar nav ul li a:hover {
+    color: #fff18a;
+}
+
+
+/* Contact Us Navigation Button */
+
+.contact-btn {
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 8px 30px;
+}
+
+.contact-btn:hover {
+    background-color: white;
+    color: #214900 !important;
+}
+
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+.contact-section {
+    min-height: 590px;
+    width: 100%;
+
+    background-color: #ffffff;
+
+    background-image:
+        linear-gradient(#e3e3e3 1px, transparent 1px),
+        linear-gradient(90deg, #e3e3e3 1px, transparent 1px);
+
+    background-size: 23px 23px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    overflow: hidden;
+}
+
+
+/* =====================================
+   CONTACT CONTAINER
+===================================== */
+
+.contact-container {
+    position: relative;
+    width: 520px;
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+}
+
+
+/* =====================================
+   TOP DECORATION
+===================================== */
+
+.top-decoration {
+    position: absolute;
+    top: 8px;
+
+    width: 520px;
+    height: 90px;
+
+    background: linear-gradient(
+        to bottom,
+        #eeeeee,
+        #999999 45%,
+        #d8d8d8 75%,
+        #ffffff
+    );
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.35),
+        inset 0 5px 10px rgba(255,255,255,0.9);
+
+    z-index: 1;
+}
+
+
+/* Inner decoration */
+
+.decoration-line {
+    position: absolute;
+
+    width: 82%;
+    height: 17px;
+
+    top: 32px;
+    left: 9%;
+
+    background: linear-gradient(
+        to bottom,
+        #777777,
+        #aaaaaa,
+        #eeeeee
+    );
+
+    border-radius: 20px;
+
+    box-shadow: inset 0 3px 5px rgba(0,0,0,0.4);
+}
+
+
+/* =====================================
+   CONTACT CARD
+===================================== */
+
+.contact-card {
+    position: relative;
+
+    width: 400px;
+    min-height: 560px;
+
+    margin-top: 47px;
+
+    padding: 20px 40px 35px;
+
+    background: linear-gradient(
+        to bottom,
+        #ffffff,
+        #eeeeee 65%,
+        #ffffff
+    );
+
+    border-radius: 15px 15px 0 0;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,0.3);
+
+    z-index: 2;
+}
+
+
+/* Contact Heading */
+
+.contact-card h1 {
+    text-align: center;
+
+    font-size: 35px;
+    font-weight: bold;
+
+    margin-bottom: 17px;
+    color: #000;
+}
+
+
+/* =====================================
+   FORM GROUP
+===================================== */
+
+.form-group {
+    display: flex;
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* Input Fields */
+
+.form-group input {
+    width: 193px;
+    height: 35px;
+
+    border: 1px solid #555;
+    border-radius: 25px;
+
+    background-color: #fff080;
+
+    padding: 5px 12px;
+
+    outline: none;
+
+    font-size: 16px;
+}
+
+.form-group input:focus {
+    border: 2px solid #214900;
+}
+
+
+/* =====================================
+   MESSAGE BOX
+===================================== */
+
+.message-group {
+    margin-top: 25px;
+}
+
+.message-group label {
+    display: block;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    margin-bottom: 7px;
+}
+
+.message-group textarea {
+    width: 100%;
+    height: 172px;
+
+    background-color: #fff080;
+
+    border: 1px solid #555;
+    border-radius: 16px;
+
+    padding: 12px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+
+    resize: none;
+    outline: none;
+}
+
+.message-group textarea:focus {
+    border: 2px solid #214900;
+}
+
+
+/* =====================================
+   SEND BUTTON
+===================================== */
+
+.send-container {
+    display: flex;
+    justify-content: flex-end;
+
+    margin-top: 17px;
+}
+
+.send-container button {
+    width: 78px;
+    height: 38px;
+
+    border: 1px solid #777;
+    border-radius: 25px;
+
+    background-color: #fff080;
+
+    color: #b52b2b;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.send-container button:hover {
+    background-color: #214900;
+    color: white;
+
+    transform: scale(1.05);
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        height: 75px;
+        padding: 0 12px;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .navbar nav ul {
+        gap: 12px;
+    }
+
+    .navbar nav ul li a {
+        font-size: 13px;
+    }
+
+    .contact-btn {
+        padding: 7px 12px;
+    }
+
+    .contact-container {
+        width: 100%;
+    }
+
+    .top-decoration {
+        width: 90%;
+    }
+
+    .contact-card {
+        width: 85%;
+        padding: 20px 20px 35px;
+    }
+
+    .contact-card h1 {
+        font-size: 28px;
+    }
+
+    .form-group label {
+        font-size: 16px;
+    }
+
+    .form-group input {
+        width: 60%;
+    }
+
+    .message-group label {
+        font-size: 17px;
+    }
+
+}
